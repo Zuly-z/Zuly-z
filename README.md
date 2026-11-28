@@ -3,7 +3,7 @@
 ![imagen alt](cc5b2c4eecf826ac746d7e6bd24c25f9.jpg)
 
 ✧⁠◝⊰.·---------
-![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/81d186141756b65f879458231bcf4de407171e1d/433aac91f2c2f023056b7c0d5a20c3ab.jpg)
+
 <!--
 **Zuly-z/Zuly-z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
