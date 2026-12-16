@@ -2,7 +2,7 @@
 
 ![imagen alt](cc5b2c4eecf826ac746d7e6bd24c25f9.jpg)
 
-ваниль, лаванда, красные ликорисы и маргаритки | @John-Fler 🥞
+ваниль, лаванда, красные ликорисы и маргаритки 
 <!--
 **Zuly-z/Zuly-z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
