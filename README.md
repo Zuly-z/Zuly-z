@@ -1,3 +1,7 @@
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31g5j2vxchqvs4ve5t335uqi7cwi&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=ff0000)](https://github.com/kittinan/spotify-github-profile)
+
+------------------------------------------------------------------------------------
+
 “𝔻𝓲𝓯𝓯𝓲𝓬𝓾𝓵𝓽 𝒯𝓲𝓶𝓮𝓼 ✦."
 
 ![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/61b1f49329f80f41378fdcee555c79ed1e823560/376d65ec1dfe2475f7c6e4f575b431cc.jpg)
