@@ -4,9 +4,9 @@
 
 “𝔻𝓲𝓯𝓯𝓲𝓬𝓾𝓵𝓽 𝒯𝓲𝓶𝓮𝓼 ✦."
 
-![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/61b1f49329f80f41378fdcee555c79ed1e823560/376d65ec1dfe2475f7c6e4f575b431cc.jpg)
+![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/f0b406222c204dffb01d9d75be04366964510cca/4eb3f4dc8db9513378284163f5f3b6bf.jpg)
 
-------------------------------------------- Auch schwierigen Zeiten begegnet man am besten mit Mut, habe Vertrauen in dich selbst und sei stark in jeder Lebenslage.
+------------------------------------------
 <!--
 **Zuly-z/Zuly-z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
