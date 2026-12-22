@@ -6,7 +6,7 @@
 
 三 - ٩ - три - 일 - 四 - egy | 三 - ٣ - ноль - 하나
 
-Me agrada: Saad, Alghaz, Gamotsanebi, Sálfræði, Tarinat, Khomun na sonchai, Fann, Sortu, Praktikuli, Hatha kull shay lil'an.
+I like it: Saad, الغاز, გამოცანები, Sálfræði, Tarinat, ข้อมูลน่าสนใจ, فن, Sortu, პრაქტიკული, هذا كل شيء للآن.
 
 ![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/f0b406222c204dffb01d9d75be04366964510cca/4eb3f4dc8db9513378284163f5f3b6bf.jpg)
 
