@@ -3,9 +3,7 @@
 ------------------------------------------------------------------------------------
 𝔻𝓲𝓯𝓯𝓲𝓬𝓾𝓵𝓽 𝒯𝓲𝓶𝓮𝓼 ✦. 🎄
 
-三 - ٩ - три - 일 - 四 - egy | 三 - ٣ - ноль - 하나
-
-![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/664c1d02b0dbd886f5d50c961ff13a382332b676/b1c0642d735563fda0ec9aa07e3c49d3.jpg)
+![imagen alt](https://github.com/Zuly-z/Zuly-z/blob/b30428ee08eae1e4b38333992597faac4a77d98f/f1ee28b6ac1b04c3cf736d3f5086eed7.jpg)
 
 ------------------------------------------
 <!--
